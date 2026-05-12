@@ -7,7 +7,7 @@ source myvenv/bin/activate
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 python manage.py migrate
-python manage.py loaddata veterinaria/fixtures/datos.json
+python -X utf8 manage.py loaddata veterinaria/fixtures/datos.json
 python manage.py runserver
 
 
